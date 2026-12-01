@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T11:38:31.138Z",
+  "updatedAt": "2026-12-01T02:09:39.014Z",
   "source": "marketplaces",
   "status": "live",
   "privacy": "Buyer names, addresses, usernames, seller IDs, order IDs, shipment IDs, prices, fees and private order notes are never published in this feed.",
@@ -480,6 +480,11 @@
     },
     {
       "month": "2026-11",
+      "orders": 0,
+      "items": 0
+    },
+    {
+      "month": "2026-12",
       "orders": 0,
       "items": 0
     }
