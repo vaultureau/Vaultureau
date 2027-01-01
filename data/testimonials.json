@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T20:14:05.079Z",
+  "updatedAt": "2027-01-01T07:39:43.256Z",
   "source": "eBay Feedback API",
   "status": "live",
   "privacy": "Only selected public seller feedback comments and public feedback images are published. Buyer usernames, user IDs, feedback IDs, listing IDs, order line item IDs, transaction IDs, prices and private account data are removed.",
@@ -7,7 +7,7 @@
     "totalSynced": 12,
     "positiveSynced": 12,
     "negativeSynced": 0,
-    "availableFeedback": 24,
+    "availableFeedback": 23,
     "feedbackScore": 32
   },
   "testimonials": [
